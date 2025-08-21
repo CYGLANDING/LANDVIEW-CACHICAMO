@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" apprev="20913" hassounds="0" appversion="7.1.2">
+  <panorama id="node1">
+    <input flat="1" overlap="1" cylinder="1" levelbiashidpi="1.000" levelbias="0.400" levelingroll="0" levelingpitch="0" width="15801" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="15161">
+      <level predecode="0" width="15801" preload="0" height="15161"/>
+      <level predecode="0" width="7900" preload="0" height="7580"/>
+      <level predecode="0" width="3950" preload="0" height="3790"/>
+      <level predecode="0" width="1975" preload="0" height="1895"/>
+      <level predecode="0" width="987" preload="0" height="947"/>
+      <level predecode="1" width="493" preload="1" height="473"/>
+      <preview color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" pan="0" fov="100" projection="4"/>
+      <flyin tilt="-90" pan="0" fov="170" projection="9"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" pan="360" scaletofit="1" fov="140" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata copyright="" comment="" title="" source="" customnodeid="" description="" tags="2Cachicamo" info="" latitude="" longitude="" nodeid="node1" author="" heading="0" datetime="02/08/2025"/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label borderradius="1" border="1" wordwrap="1" textalpha="1" background="1" textcolor="0x000000" backgroundalpha="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundcolor="0xffffff" enabled="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1" backgroundcolor="0x0000ff"/>
+      <hotspot tilt="-1.54" pan="14.03" skinid="ht_node" id="Point01" title="" url="{node2}" target="4.5/1.8/100.0" description=""/>
+    </hotspots>
+    <media/>
+    <transition delay="none" blendcolor="0x000000" zoomin="0" zoomspeed="2" type="crossdissolve" softedge="0" zoomout="0" zoomafterinfov="140" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" zoomfov="40" enabled="1"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control invertcontrol="1" lockedmouse="0" lockedkeyboard="0" contextvr="1" dblclickfullscreen="0" lockedwheel="0" hideabout="0" simulatemass="1" sensitivity="8" contextfullscreen="1" lockedkeyboardzoom="0" rubberband="0" invertwheel="0" speedwheel="1" zoomcentercursor="1" contextprojections="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input overlap="1" levelbiashidpi="1.000" levelbias="0.400" levelingroll="0" levelingpitch="0" width="2164" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" height="2164">
+      <level predecode="0" width="2164" preload="0" height="2164"/>
+      <level predecode="0" width="1082" preload="0" height="1082"/>
+      <level predecode="0" width="541" preload="0" height="541"/>
+      <level predecode="1" width="270" preload="1" height="270"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" pan="0" fov="100" projection="12"/>
+      <flyin tilt="-90" pan="0" fov="170" projection="12"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max tilt="90" pan="360" scaletofit="1" fov="140" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata copyright="" comment="" title="" source="" customnodeid="" description="" tags="landview" info="" latitude="" longitude="" nodeid="node2" author="" heading="0" datetime="5/08/2025 9:01 a. m."/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label borderradius="1" border="1" wordwrap="1" textalpha="1" background="1" textcolor="0x000000" backgroundalpha="1" width="180" bordercolor="0x000000" borderalpha="1" height="20" backgroundcolor="0xffffff" enabled="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" bordercolor="0x0000ff" borderalpha="1" handcursor="1" backgroundcolor="0x0000ff"/>
+    </hotspots>
+    <media/>
+    <transition delay="none" blendcolor="0x000000" zoomin="0" zoomspeed="2" type="crossdissolve" softedge="0" zoomout="0" zoomafterinfov="140" zoomafteroutfov="40" blendtime="1" zoomoutpause="1" zoomfov="40" enabled="1"/>
+    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0" clipsrandom="0"/>
+    <control invertcontrol="1" lockedmouse="0" lockedkeyboard="0" contextvr="1" dblclickfullscreen="0" lockedwheel="0" hideabout="0" simulatemass="1" sensitivity="8" contextfullscreen="1" lockedkeyboardzoom="0" rubberband="0" invertwheel="0" speedwheel="1" zoomcentercursor="1" contextprojections="0"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" comment="" tags="" title="Maquito 08/2025" author="CYG LAND ING" description="Plataforma abandonada"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
